@@ -1,0 +1,58 @@
+body{
+    background-image: url(paintball.svg);
+    background-repeat: no-repeat;
+    
+    background-size: cover;
+}
+h1{
+   font-family: "Caveat";
+   font-size: 50px;
+   color:#D2691E;
+   text-align: center;
+
+}
+h2{
+font-family: "Caveat";
+font-size: 30px;
+color:#00008B
+   
+}
+h3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    color:#008B8B;
+}
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    color:white;
+    font-weight: bolder;
+    
+}
+li{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+a:visited{
+color: grey;
+}
+a:hover{
+    color:red;
+    font-weight: bold;
+}
+a:active{
+    color:green;
+}
+table,tr,th,td{
+    border: solid brown;
+    width: 33%;
+    border-collapse: collapse;
+    margin: auto;
+    background-color: antiquewhite;
+}
+#caja1{
+    background-color: darkslategray;
+}
+#caja2{
+    background-color: darkslategrey;
+    width: 20%;
+}
